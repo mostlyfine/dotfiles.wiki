@@ -14,3 +14,11 @@ $ git clone git://github.com/sstephenson/rbenv.git ~/.rbenv
 $ git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
 $ git clone git://github.com/rkh/rbenv-update.git ~/.rbenv/plugins/rbenv-update
 ```
+
+# nvm
+```shell
+$ git clone git://github.com/creationix/nvm.git ~/.nvm
+$ source ~/.nvm/nvm.sh
+$ nvm install 0.11.10
+$ nvm default 0.11.10
+```
