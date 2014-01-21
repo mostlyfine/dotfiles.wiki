@@ -19,6 +19,7 @@ $ git clone git://github.com/rkh/rbenv-update.git ~/.rbenv/plugins/rbenv-update
 ```shell
 $ git clone git://github.com/creationix/nvm.git ~/.nvm
 $ source ~/.nvm/nvm.sh
-$ nvm install 0.11.10
-$ nvm default 0.11.10
+$ nvm install 0.11
+$ nvm use 0.11
+$ nvm alias default 0.11
 ```
