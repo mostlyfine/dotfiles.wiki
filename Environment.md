@@ -1,3 +1,9 @@
+コンパイル失敗するときはgrepオプションが悪さをしている。(行番号、color、tmp....)
+
+```shell
+$ export GREP_OPTIONS=
+```
+
 # plenv
 
 ```shell
