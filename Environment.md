@@ -29,3 +29,16 @@ $ nvm install 0.11
 $ nvm use 0.11
 $ nvm alias default 0.11
 ```
+
+# pyenv
+```shell
+git clone git://github.com/yyuu/pyenv.git ~/.pyenv
+pyenv install 3.3.3
+pyenv gloval 3.3.3
+pyenv rehash
+```
+
+## virtualenv
+```shell
+git clone git://github.com/yyuu/pyenv-virtualenv.git ~/.plenv/plugins/pyenv-virtualenv
+pyenv virtualenv env333
