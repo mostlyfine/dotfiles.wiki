@@ -30,6 +30,13 @@ $ nvm use 0.11
 $ nvm alias default 0.11
 ```
 
+# ndenv
+```shell
+git clone git@github.com:riywo/ndenv.git ~/.ndenv
+mkdir .ndenv/plugins
+git clone git@github.com:riywo/node-build.git ~/.ndenv/plugins/node-build
+```
+
 # pyenv
 ```shell
 git clone git://github.com/yyuu/pyenv.git ~/.pyenv
