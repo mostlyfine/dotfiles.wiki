@@ -19,6 +19,7 @@ $ plenv install-cpanm
 $ git clone git://github.com/sstephenson/rbenv.git ~/.rbenv
 $ git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
 $ git clone git://github.com/rkh/rbenv-update.git ~/.rbenv/plugins/rbenv-update
+$ git clone git@github.com:sstephenson/rbenv-default-gems.git ~/.rbenv/plugins/rbenv-default-gems
 ```
 
 # nvm
